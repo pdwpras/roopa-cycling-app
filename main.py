@@ -52,7 +52,7 @@ ORDER_FIELD_KEYS = [
 
 st.set_page_config(
     page_title="Roopa Cycling Workshop",
-    page_icon="🚲",
+    page_icon=str(ROOT / "roopa-logo.png"),
     layout="wide",
 )
 
@@ -60,7 +60,7 @@ st.markdown(
     """
     <style>
     html, body, [class*="css"] { font-family: 'Segoe UI', Arial, sans-serif; }
-    .stApp { background: #fbf5fa; color: #34202f; }
+    .stApp { background: #fff7f9; color: #34202f; }
     .stApp h1, .stApp h2, .stApp h3, .stApp p,
     .stApp label, [data-testid="stWidgetLabel"] p,
     [data-testid="stMarkdownContainer"] { color: #34202f; }
@@ -103,6 +103,11 @@ st.markdown(
       background: #eee8ec !important; color: #5c4a56 !important;
       border-color: #cbbdc6 !important; opacity: 1 !important;
     }
+    .brand-name { color: #34202f; font-size: 1.15rem; font-weight: 800; }
+    .brand-tagline {
+      color: #5c4a56; font-size: .75rem; font-weight: 600;
+      letter-spacing: .06em; text-transform: uppercase;
+    }
     [data-baseweb="input"] input,
     [data-baseweb="textarea"] textarea,
     [data-testid="stDateInput"] input,
@@ -113,6 +118,11 @@ st.markdown(
     [data-baseweb="input"] input::placeholder,
     [data-baseweb="textarea"] textarea::placeholder {
       color: #746370 !important; opacity: 1;
+    }
+    .stApp input:focus, .stApp textarea:focus,
+    .stApp [data-baseweb="select"]:focus-within {
+      border-color: #f0154b !important;
+      box-shadow: 0 0 0 3px rgba(240, 21, 75, .18) !important;
     }
     a { color: #9c0a32 !important; }
     </style>
@@ -208,6 +218,19 @@ def reset_transaction() -> None:
     st.session_state["repaint"] = 0
     st.session_state["shipping"] = 0
     st.session_state["operations"] = 0
+
+
+def render_brand_header() -> None:
+    logo_path = ROOT / "roopa-logo.png"
+    logo_col, title_col = st.columns([0.16, 1], vertical_alignment="center")
+    if logo_path.exists():
+        logo_col.image(str(logo_path), width=54)
+    title_col.markdown(
+        '<div class="brand-name">Roopa Cycling Workshop</div>'
+        '<div class="brand-tagline">Bengkel sepeda · Form rakitan</div>',
+        unsafe_allow_html=True,
+    )
+    st.divider()
 
 
 def rows_from_part_data() -> list[dict[str, Any]]:
@@ -467,14 +490,14 @@ def receipt_html(record: dict[str, Any]) -> str:
 <html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>Nota {html.escape(fields["order_no"])}</title>
 <style>
-body{{font:14px/1.5 Arial,sans-serif;color:#28212a;background:#f7f2f5;margin:0;padding:24px}}
+body{{font:14px/1.5 Arial,sans-serif;color:#28212a;background:#fff7f9;margin:0;padding:24px}}
 article{{max-width:760px;margin:auto;background:#fff;padding:28px}}
 header{{display:flex;justify-content:space-between;gap:20px;border-bottom:2px solid #bd0d3d;padding-bottom:16px}}
 h1{{color:#bd0d3d;font-size:22px;margin:0}} h2{{margin:0;font-size:18px}}
 .meta{{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:18px 0}}
 .meta span{{display:block;color:#746b72;font-size:10px;text-transform:uppercase}}
 table{{width:100%;border-collapse:collapse;table-layout:fixed}}th,td{{padding:7px 6px;border:1px solid #e8e1e6;text-align:left;overflow-wrap:anywhere}}
-th{{background:#fbf5fa}}.amount{{text-align:right;white-space:nowrap}}.cost{{display:flex;justify-content:space-between;padding:5px 0}}
+th{{background:#fff0f3}}.amount{{text-align:right;white-space:nowrap}}.cost{{display:flex;justify-content:space-between;padding:5px 0}}
 .total{{display:flex;justify-content:space-between;margin-top:18px;padding:13px 0;border-top:2px solid #bd0d3d;font-size:17px;font-weight:bold}}
 @media print{{body{{background:#fff;padding:0}}article{{max-width:none;padding:0}}}}
 </style>
@@ -1149,6 +1172,8 @@ with st.sidebar:
         "Unduh file Excel sebagai salinan; data sesi tidak dijamin tersimpan "
         "setelah sesi atau server berakhir."
     )
+
+render_brand_header()
 
 if page == "Form transaksi":
     form_page()
