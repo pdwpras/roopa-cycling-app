@@ -1,0 +1,168 @@
+[
+  {
+    "category": "FRAMESET & STRUKTUR",
+    "parts": [
+      "Frame / frameset",
+      "Fork / garpu depan",
+      "Rear shock (untuk full suspension)",
+      "Headset upper & lower",
+      "Headset bearing",
+      "Headset compression ring / crown race",
+      "Headset top cover",
+      "Headset spacer",
+      "Top cap & baut",
+      "Thru axle / quick release depan",
+      "Thru axle / quick release belakang",
+      "Seat clamp / seatpost clamp",
+      "Frame grommet / cable port cover"
+    ]
+  },
+  {
+    "category": "COCKPIT & KEMUDI",
+    "parts": [
+      "Handlebar",
+      "Stem",
+      "Handlebar shim (jika diperlukan)",
+      "Grip / bar tape",
+      "Bar-end plug / handlebar end cap",
+      "Bar-end (jika digunakan)",
+      "Handlebar computer mount",
+      "Bell / bel",
+      "Aero bar / clip-on (opsional)"
+    ]
+  },
+  {
+    "category": "DRIVETRAIN & TRANSMISI",
+    "parts": [
+      "Shifter / brake-shifter",
+      "Rear derailleur",
+      "Front derailleur (jika 2x)",
+      "Crankset (crank arm & spider)",
+      "Chainring",
+      "Bottom bracket",
+      "Cassette / sprocket",
+      "Rantai / chain",
+      "Quick link / chain pin",
+      "Rear derailleur hanger",
+      "Pulley / jockey wheel",
+      "Chain guide / bash guard (opsional)",
+      "Baut crank / preload cap",
+      "Baut chainring",
+      "Baut derailleur / hanger"
+    ]
+  },
+  {
+    "category": "WHEELSET & HUB",
+    "parts": [
+      "Wheelset depan",
+      "Wheelset belakang",
+      "Rim / velg depan (jika rakit custom)",
+      "Rim / velg belakang (jika rakit custom)",
+      "Hub depan (jika rakit custom)",
+      "Hub belakang (jika rakit custom)",
+      "Jari-jari / spokes",
+      "Nipple jari-jari",
+      "Rim tape / tubeless tape",
+      "Freehub body / driver (jika terpisah)",
+      "End cap hub / spacer",
+      "Bearing hub (jika perlu penggantian)"
+    ]
+  },
+  {
+    "category": "BAN & SISTEM TUBELESS",
+    "parts": [
+      "Ban depan",
+      "Ban belakang",
+      "Inner tube depan",
+      "Inner tube belakang",
+      "Tubeless valve depan",
+      "Tubeless valve belakang",
+      "Sealant tubeless",
+      "Tire insert / rim protection (opsional)"
+    ]
+  },
+  {
+    "category": "SISTEM REM",
+    "parts": [
+      "Brake lever (jika terpisah dari shifter)",
+      "Caliper rem depan",
+      "Caliper rem belakang",
+      "Rotor depan (disc brake)",
+      "Rotor belakang (disc brake)",
+      "Brake pad depan",
+      "Brake pad belakang",
+      "Kabel rem & housing (mechanical)",
+      "Selang hidrolik depan",
+      "Selang hidrolik belakang",
+      "Oli mineral / DOT sesuai spesifikasi",
+      "Olive, insert & compression nut",
+      "Baut caliper & rotor",
+      "Adapter caliper (jika diperlukan)",
+      "Brake noodle / ferrule (jika diperlukan)"
+    ]
+  },
+  {
+    "category": "SISTEM KAKI & POSISI RIDER",
+    "parts": [
+      "Seatpost",
+      "Saddle",
+      "Seatpost shim (jika diperlukan)",
+      "Pedal kiri",
+      "Pedal kanan",
+      "Cleat (untuk clipless pedal)",
+      "Baut cleat"
+    ]
+  },
+  {
+    "category": "KABEL, KONTROL & ELEKTRONIK",
+    "parts": [
+      "Shift cable & housing (mechanical)",
+      "Ferrule / end cap kabel",
+      "Cable guide / cable clip",
+      "Di2 / electronic wire (jika elektronik)",
+      "Junction / wireless unit (jika diperlukan)",
+      "Battery & battery holder (jika elektronik)",
+      "Charger (jika elektronik)"
+    ]
+  },
+  {
+    "category": "AKSESORIS & KELENGKAPAN",
+    "parts": [
+      "Bottle cage",
+      "Bottle cage bolt",
+      "Kickstand / standar (jika digunakan)",
+      "Front / rear light (jika termasuk paket)",
+      "Cycling computer / speedometer (opsional)",
+      "Saddle bag / tool bag (opsional)",
+      "Reflector (jika diperlukan)",
+      "Mudguard / fender (opsional)",
+      "Pedal washer / spacer"
+    ]
+  },
+  {
+    "category": "HARDWARE & MATERIAL KECIL",
+    "parts": [
+      "Baut & washer stem",
+      "Baut & washer bottle cage",
+      "Baut & washer aksesoris",
+      "Baut rotor cadangan / pengikat",
+      "Cable end cap / cable crimp",
+      "Zip tie / cable tie",
+      "Grease / gemuk perakitan (alokasi)",
+      "Carbon assembly paste (jika diperlukan)",
+      "Threadlocker / pengunci baut (alokasi)",
+      "Isolasi / pelindung frame",
+      "Frame protection / clear film (opsional)"
+    ]
+  },
+  {
+    "category": "FINISHING & PENGUJIAN",
+    "parts": [
+      "Wheel truing / centering (jasa)",
+      "Bleeding rem (jasa/material)",
+      "Setup & tuning drivetrain (jasa)",
+      "Setting posisi rider / bike fit (jasa opsional)",
+      "Pengecekan akhir & test ride (jasa)"
+    ]
+  }
+]
