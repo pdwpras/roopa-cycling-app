@@ -90,6 +90,8 @@ st.markdown(
       background: #bd0d3d !important; color: #fff !important;
       border: 1px solid #9c0a32 !important;
     }
+    .stButton > button[kind="primary"] p,
+    .stButton > button[kind="primary"] span { color: #fff !important; }
     .stButton > button[kind="primary"]:hover {
       background: #9c0a32 !important; color: #fff !important;
     }
