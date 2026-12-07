@@ -61,21 +61,60 @@ st.markdown(
     <style>
     html, body, [class*="css"] { font-family: 'Segoe UI', Arial, sans-serif; }
     .stApp { background: #fbf5fa; color: #34202f; }
+    .stApp h1, .stApp h2, .stApp h3, .stApp p,
+    .stApp label, [data-testid="stWidgetLabel"] p,
+    [data-testid="stMarkdownContainer"] { color: #34202f; }
+    [data-testid="stCaptionContainer"] p,
+    .stApp small { color: #5c4a56 !important; }
     [data-testid="stHeader"] { background: transparent; }
+    [data-testid="stSidebar"] { background: #fff0f3; }
+    [data-testid="stSidebar"] p,
+    [data-testid="stSidebar"] label { color: #34202f !important; }
     [data-testid="stMetric"] {
-      background: #fff; border: 1px solid #eee3ec; border-radius: 14px;
+      background: #fff; color: #34202f; border: 1px solid #d8cbd3; border-radius: 14px;
       padding: 14px 16px; box-shadow: 0 8px 24px rgba(88, 35, 69, .04);
     }
+    [data-testid="stMetricLabel"] { color: #55414f !important; }
+    [data-testid="stMetricValue"] { color: #34202f !important; }
     div[data-testid="stExpander"] {
-      border: 1px solid #eee3ec; border-radius: 12px; background: #fff;
+      border: 1px solid #d8cbd3; border-radius: 12px; background: #fff;
     }
-    .roopa-caption { color: #80717b; }
-    .roopa-highlight {
-      padding: 16px 18px; border: 1px solid #f5d3dd; border-radius: 14px;
-      background: #fff0f3;
+    [data-testid="stExpander"] summary,
+    [data-testid="stExpander"] summary p { color: #34202f !important; }
+    .stButton > button[kind="secondary"],
+    [data-testid="stDownloadButton"] > button {
+      background: #fff !important; color: #34202f !important;
+      border: 1px solid #897382 !important;
     }
-    .roopa-highlight small { color: #806b73; }
-    .roopa-highlight strong { color: #bd0d3d; font-size: 1.55rem; }
+    .stButton > button[kind="primary"] {
+      background: #bd0d3d !important; color: #fff !important;
+      border: 1px solid #9c0a32 !important;
+    }
+    .stButton > button[kind="primary"]:hover {
+      background: #9c0a32 !important; color: #fff !important;
+    }
+    .stButton > button[kind="secondary"]:hover,
+    [data-testid="stDownloadButton"] > button:hover {
+      background: #fff0f3 !important; color: #34202f !important;
+      border-color: #bd0d3d !important;
+    }
+    .stButton > button:disabled,
+    [data-testid="stDownloadButton"] > button:disabled {
+      background: #eee8ec !important; color: #5c4a56 !important;
+      border-color: #cbbdc6 !important; opacity: 1 !important;
+    }
+    [data-baseweb="input"] input,
+    [data-baseweb="textarea"] textarea,
+    [data-testid="stDateInput"] input,
+    [data-baseweb="select"] > div {
+      background: #fff !important; color: #34202f !important;
+      border-color: #897382 !important;
+    }
+    [data-baseweb="input"] input::placeholder,
+    [data-baseweb="textarea"] textarea::placeholder {
+      color: #746370 !important; opacity: 1;
+    }
+    a { color: #9c0a32 !important; }
     </style>
     """,
     unsafe_allow_html=True,
